@@ -1,5 +1,5 @@
-opencv-python==4.1.0.25
+opencv-python==4.8.1.78
 scikit-image==0.15.0
 tensorboardX==1.8
-torch==1.2.0
+torch==2.13.0
 torchvision==0.3.0
